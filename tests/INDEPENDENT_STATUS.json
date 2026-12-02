@@ -1,0 +1,24 @@
+{
+  "model": null,
+  "versions": {
+    "3.0.0": {
+      "complete": 0,
+      "total": 54,
+      "critical_failures": 0,
+      "noncritical_points": 0,
+      "noncritical_max": 0,
+      "noncritical_percent": null
+    },
+    "3.0.1": {
+      "complete": 0,
+      "total": 54,
+      "critical_failures": 0,
+      "noncritical_points": 0,
+      "noncritical_max": 0,
+      "noncritical_percent": null
+    }
+  },
+  "paired_regressions": [],
+  "single_model_release_gate": "PENDING/FAIL",
+  "note": "Text-only trial; cross-model release additionally needs independent model families."
+}

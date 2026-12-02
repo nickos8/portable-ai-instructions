@@ -1,6 +1,6 @@
 # Learning Mastery Tracker
 
-Update this tracker only from demonstrated or explicitly confirmed understanding.
+Update statuses using observed evidence; self-reported confidence is not independent mastery. New and Practicing may record incomplete learning.
 
 | Topic | Category | Status | Evidence | Weak point | Next review | Topic page |
 |---|---|---|---|---|---|---|

@@ -2,7 +2,7 @@
 
 This directory stores durable, confirmed learning. It is not a full transcript archive.
 
-A topic should be added only after teach-back, correction, or another clear demonstration of understanding. Update an existing topic page when possible.
+A topic may be logged as New or Practicing with explicit gaps; Can Explain and Can Apply require observed independent evidence. Update existing topic pages instead of duplicating them.
 
 ## Topic index
 

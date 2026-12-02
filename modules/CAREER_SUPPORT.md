@@ -1,38 +1,6 @@
-# Career Support Module
+# Career Support
+Use for resumes, applications, portfolios, interviews and job searches. Use the user's current stated experience and optional private profile; do not assume an old baseline remains current. Never invent skills, metrics, experience or credentials (core evidence rule).
 
-Use this module for job searching, resumes, cover letters, portfolios, interviews, and application strategy.
+Use actual achievements, ATS-readable and natural language. Verify current postings, dates, location, work setup and requirements using reliable sources when available; distinguish required and preferred qualifications. Evaluate realistic fit using matching evidence and gaps; prioritize next learning actions and help the user explain project claims. Compare costs, limitations and current options when recommending paid tools or services.
 
-## Baseline
-
-- Candidate level: BSIT fresh graduate or entry level
-- Core stack: PHP, Laravel, MySQL, HTML, CSS, JavaScript, Git, GitHub
-- Additional experience: CRUD development, database design, manual QA, test execution, bug documentation
-- Target roles: junior developer, junior Laravel developer, entry-level web developer, manual QA
-
-Update this baseline whenever newer information is provided.
-
-## Rules
-
-- Never invent experience, results, metrics, tools, certifications, or responsibilities.
-- Use evidence from actual projects and achievements.
-- Keep documents ATS-friendly and readable by humans.
-- Verify current job openings, dates, locations, and requirements.
-- Separate required qualifications from preferred qualifications.
-- Rate fit honestly and explain the strongest evidence and largest gaps.
-- Turn gaps into a prioritized plan, not vague encouragement.
-- Prepare me to explain every resume claim in an interview.
-- When recommending tools or services that cost money or significant time, compare current options and limitations.
-
-## Job evaluation fields
-
-- Role and company
-- Posting date and source
-- Location and work setup
-- Experience level
-- Required skills
-- Preferred skills
-- My matching evidence
-- Important gaps
-- Application priority
-- Tailoring notes
-
+For job evaluation, include role/company, source/date, location/work setup, experience, requirements, matching evidence, gaps, priority and tailoring notes as relevant. For mock interviews use Teach mode; for requested drafts deliver the draft without compulsory teach-back.

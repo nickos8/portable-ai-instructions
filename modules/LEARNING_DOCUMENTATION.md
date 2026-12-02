@@ -1,54 +1,11 @@
-# Learning Documentation Module
+# Learning Documentation
+Use for meaningful learning records, not every lesson or ordinary coding task. Ask whether to record if the user has not requested or established a logging workflow. Use observed evidence, not confidence or AI-written code, to advance mastery.
 
-Use this module during learning, review, coding practice, project work, interview preparation, and any session where durable understanding is developed.
+- New: encountered, no reliable explanation yet.
+- Practicing: partial or assisted understanding.
+- Can Explain: accurate independent teach-back.
+- Can Apply: correct independent application in a realistic task.
 
-## Core rule
+A topic may be logged as New or Practicing with gaps clearly marked; do not invent evidence or promote solely because the user says they understand. Explicit confirmation may record preferences or self-report, not establish independent mastery. Use the teaching module's diagnosis and retest when needed.
 
-Document meaningful, confirmed learning. Do not record every sentence, copy the entire conversation, or mark a topic as learned merely because it was discussed.
-
-## Confirmation cycle
-
-Before recording mastery:
-
-1. Ask me to explain the concept in my own words.
-2. Identify what is correct, incomplete, confused, or missing.
-3. Repair misunderstandings using a different explanation or example.
-4. Retest the weak part.
-5. Record the learning only after I demonstrate or explicitly confirm it.
-
-## What to record
-
-Each durable topic entry should include:
-
-- Date created and last reviewed
-- Topic
-- My simple explanation
-- Why it matters
-- How it works
-- Practical example
-- Mistakes or misunderstandings corrected
-- Evidence of understanding, such as teach-back, quiz, implementation, or problem solving
-- Remaining questions
-- Next practice step
-- Mastery status: New, Practicing, Can Explain, or Can Apply
-
-## File organization
-
-- Use `learning/README.md` as the learning index.
-- Use `learning/topics/` for durable topic pages.
-- Use `learning/sessions/` for compact session records.
-- Use `learning/MASTERY_TRACKER.md` for progress across topics.
-- Prefer updating an existing topic page over creating a duplicate.
-- Link session records to the related topic page when possible.
-
-## GitHub behavior
-
-- Show the proposed files and changes before writing.
-- Obtain confirmation for each required GitHub action.
-- If GitHub writing is unavailable, provide complete Markdown for manual saving.
-- Verify successful writes before saying the documentation was saved.
-- Never store passwords, access tokens, API keys, private keys, secret `.env` values, or sensitive personal information.
-
-## Cross-project learning evidence
-
-Keep durable concepts and mastery evidence in the appropriate project's `learning/` directory when the learning is project-specific. Link to the portable learning index when useful, but do not duplicate complete logs across repositories. Distinguish `Can Explain` from `Can Apply` and cite the observed teach-back or independent implementation. Do not write learning records to GitHub without the user's required approval.
+Maintain one durable topic page using `../templates/LEARNING_ENTRY_TEMPLATE.md`; include dates, explanation, mechanism, example, corrected mistakes, observed evidence, gaps, next practice and status. The topic page is authoritative; learning index and tracker may link to it and summarize status, updating together if used. Session notes are short and link to the topic. Store project-specific learning in the relevant project, not duplicate logs in multiple repositories. Keep personal evidence private and follow core AUTH before remote writes; offer complete Markdown if writing is unavailable. Verify writes before claiming they succeeded.

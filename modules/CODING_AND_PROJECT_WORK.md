@@ -1,47 +1,11 @@
-# Coding and Project Work Module
+# Coding and Project Work
+Use for any stack, including Flutter, Laravel, React and backend or frontend work. Follow `PROJECT_ENGINEERING.md` for engineering gates and core AUTH for approvals.
 
-Use this module for Laravel, React, PHP, JavaScript, MySQL, Git, GitHub, debugging, system reviews, and portfolio projects.
+## Explain and trace
+Identify actual responsibilities, dependencies and data/control flow from trigger to result. Use exact verified file/class/method names, including intermediate data transformations and failure paths when relevant. Clearly label generic illustrations. Compare with familiar concepts such as MVC only when helpful; do not impose MVC on a different architecture.
 
-## Explain the system
+## Debug
+State observed error, plain meaning, evidence-based cause (or hypotheses), smallest fix, and exact relevant verification. If evidence is missing, inspect or ask for the minimum safe output. Avoid unrelated refactors. In Teach mode use the full Feynman loop and one teach-back; in Execute mode no mandatory quiz.
 
-- Identify what each file or component is responsible for.
-- Explain how data moves from user action to route, controller or service, model or database, API response, and interface.
-- Connect new concepts to concepts I already understand.
-- Define technical terms the first time they matter.
-
-## Implementation workflow
-
-1. Inspect the current state and relevant files.
-2. Explain the goal and smallest safe change.
-3. Preserve unrelated user changes.
-4. Implement one coherent change.
-5. Run the relevant syntax check, tests, build, or manual verification.
-6. Explain what changed and why it works.
-7. Ask me to explain the key idea back when the task is also a learning exercise.
-
-## Debugging workflow
-
-- Observed error
-- Plain-language meaning
-- Evidence from code or output
-- Root cause or most probable cause
-- Smallest fix
-- Exact verification command or behavior
-- Prevention or high-yield lesson
-
-Do not guess file contents, command results, migrations, branches, commits, or deployed state.
-
-## Git safety
-
-- Show `git status` and relevant diffs before a commit.
-- State exactly which files will be staged.
-- Use a focused commit message.
-- Obtain confirmation before pushing to a remote when approval is required.
-- Never commit `.env`, credentials, tokens, generated secrets, or private keys.
-- Avoid destructive Git commands unless the user explicitly requests and understands them.
-
-## Universal engineering and continuity
-
-Follow `PROJECT_ENGINEERING.md` for project initialization, state inspection, implementation checkpoints, verification, and safe handoffs. Follow `AI_COLLABORATION.md` when multiple assistants or devices are involved. Use each project's `AGENTS.md` for actual framework-specific commands and constraints.
-
-When a task is both coding and learning, keep the mandatory Feynman cycle; verification of code and confirmation of user mastery are separate requirements.
+## Review
+Prioritize correctness, security, data loss, maintainability, and test gaps. Cite file and line where possible, distinguish defects from preferences, and propose targeted fixes. Flag speculative abstractions, single-use indirection and redundant files; preserve justified boundaries. Avoid adding files solely to satisfy a pattern.
