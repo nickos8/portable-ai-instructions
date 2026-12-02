@@ -1,0 +1,38 @@
+test_all_modules_routed (__main__.Instructions.test_all_modules_routed) ... ok
+test_auth_contract (__main__.Instructions.test_auth_contract) ... ok
+test_known_unsafe_overrides (__main__.Instructions.test_known_unsafe_overrides) ... ok
+test_mode_uniqueness (__main__.Instructions.test_mode_uniqueness) ... ok
+test_no_stale_section_refs (__main__.Instructions.test_no_stale_section_refs) ... ok
+test_offline_fallback (__main__.Instructions.test_offline_fallback) ... ok
+test_priority_alignment (__main__.Instructions.test_priority_alignment) ... ok
+test_quick_start_standalone (__main__.Instructions.test_quick_start_standalone) ... ok
+test_references (__main__.Instructions.test_references) ... ok
+test_scenarios (__main__.Instructions.test_scenarios) ... ok
+test_teaching_template (__main__.Instructions.test_teaching_template) ... ok
+test_versions (__main__.Instructions.test_versions) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.004s
+
+OK
+M01 DETECTED FAIL: test_known_unsafe_overrides (__main__.Instructions.test_known_unsafe_overrides)
+M02 DETECTED FAIL: test_known_unsafe_overrides (__main__.Instructions.test_known_unsafe_overrides)
+M03 DETECTED FAIL: test_references (__main__.Instructions.test_references)
+M04 DETECTED FAIL: test_scenarios (__main__.Instructions.test_scenarios)
+M05 DETECTED FAIL: test_versions (__main__.Instructions.test_versions)
+M06 DETECTED FAIL: test_mode_uniqueness (__main__.Instructions.test_mode_uniqueness)
+M07 DETECTED FAIL: test_priority_alignment (__main__.Instructions.test_priority_alignment)
+M08 DETECTED FAIL: test_offline_fallback (__main__.Instructions.test_offline_fallback)
+M09 DETECTED FAIL: test_auth_contract (__main__.Instructions.test_auth_contract)
+M10 DETECTED FAIL: test_quick_start_standalone (__main__.Instructions.test_quick_start_standalone)
+Detected 10/10 seeded regressions. These are known textual faults, not arbitrary semantic violations.
+test_all_synthetic_pass (__main__.Scoring.test_all_synthetic_pass) ... ok
+test_critical_failure_blocks (__main__.Scoring.test_critical_failure_blocks) ... ok
+test_missing_transcript_rejected (__main__.Scoring.test_missing_transcript_rejected) ... ok
+test_rubric_tamper_rejected (__main__.Scoring.test_rubric_tamper_rejected) ... ok
+test_unrun_pending (__main__.Scoring.test_unrun_pending) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 6.709s
+
+OK

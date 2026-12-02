@@ -1,5 +1,25 @@
 # Changelog
 
+## 3.0.1 - proposed (2026-12-02)
+
+- Disambiguate knowledge review vs artifact review; preserve ongoing teaching while allowing direct side questions.
+- Distinguish authorized local branches/commits from remote mutations; no implicit push.
+- Add a standalone Feynman fallback to master, quick start and AGENTS adapter.
+- Align priority order across entry points, separating mandatory constraints from ordinary conventions.
+- Strengthen structural and mutation checks; add a blinded behavioral evaluation kit. Independent assistant trials are pending.
+
+## 3.0.0 - proposed (2026-12-02)
+
+### Changed
+- Introduced explicit task modes and scoped Feynman teaching, with complete overview/plan exceptions and non-recursive introduction.
+- Consolidated authorization, evidence, communication and engineering responsibilities; batch approval requires exact disclosed scope.
+- Made documentation and project inspection proportional to task size; retained offline essentials and explicit architecture constraints.
+- Removed personal career baseline from distributed instructions; clarified public/private storage and evidence-based mastery.
+- Added structural checks and scenario evaluation rubric. No claim of independent cross-assistant validation.
+
+### Migration
+Prepend this entry to existing CHANGELOG.md after approval; preserve all historical entries. Keep existing security checklist, learning records and unmodified templates. Update the two learning index/status descriptions to permit New/Practicing without claiming mastery. Review changes before publication.
+
 ## 2.0.0 - 2026-11-13
 
 ### Added
