@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.0.2 - proposed (2026-12-02)
+
+- Add a skill-first entry point for explicit session activation and native skill discovery where supported.
+- Resolve references from a single source revision; confirm only the actually loaded version and access level.
+- Retain the v3.0.1 core rules, modules, templates and safety boundaries; no installation or remote writes during activation.
+- Add skill metadata, reference, activation and mutation checks. Independent behavioral and native-client tests remain pending.
+
 ## 3.0.1 - proposed (2026-12-02)
 
 - Disambiguate knowledge review vs artifact review; preserve ongoing teaching while allowing direct side questions.

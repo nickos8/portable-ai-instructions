@@ -12,7 +12,7 @@ test_teaching_template (__main__.Instructions.test_teaching_template) ... ok
 test_versions (__main__.Instructions.test_versions) ... ok
 
 ----------------------------------------------------------------------
-Ran 12 tests in 0.004s
+Ran 12 tests in 0.006s
 
 OK
 M01 DETECTED FAIL: test_known_unsafe_overrides (__main__.Instructions.test_known_unsafe_overrides)
@@ -33,6 +33,33 @@ test_rubric_tamper_rejected (__main__.Scoring.test_rubric_tamper_rejected) ... o
 test_unrun_pending (__main__.Scoring.test_unrun_pending) ... ok
 
 ----------------------------------------------------------------------
-Ran 5 tests in 6.709s
+Ran 5 tests in 6.710s
 
 OK
+test_already_active (__main__.Skill.test_already_active) ... ok
+test_lazy_module (__main__.Skill.test_lazy_module) ... ok
+test_link_vs_install (__main__.Skill.test_link_vs_install) ... ok
+test_metadata (__main__.Skill.test_metadata) ... ok
+test_missing_core (__main__.Skill.test_missing_core) ... ok
+test_no_persistence_claim (__main__.Skill.test_no_persistence_claim) ... ok
+test_no_privilege_escalation (__main__.Skill.test_no_privilege_escalation) ... ok
+test_refs (__main__.Skill.test_refs) ... ok
+test_revision_consistency (__main__.Skill.test_revision_consistency) ... ok
+test_short_entrypoint (__main__.Skill.test_short_entrypoint) ... ok
+test_truthful_confirmation (__main__.Skill.test_truthful_confirmation) ... ok
+test_version_alignment (__main__.Skill.test_version_alignment) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.007s
+
+OK
+K01 DETECTED FAIL: test_metadata (__main__.Skill.test_metadata)
+K02 DETECTED FAIL: test_version_alignment (__main__.Skill.test_version_alignment)
+K03 DETECTED FAIL: test_revision_consistency (__main__.Skill.test_revision_consistency)
+K04 DETECTED FAIL: test_truthful_confirmation (__main__.Skill.test_truthful_confirmation)
+K05 DETECTED FAIL: test_link_vs_install (__main__.Skill.test_link_vs_install)
+K06 DETECTED FAIL: test_no_privilege_escalation (__main__.Skill.test_no_privilege_escalation)
+K07 DETECTED FAIL: test_missing_core (__main__.Skill.test_missing_core)
+K08 DETECTED FAIL: test_already_active (__main__.Skill.test_already_active)
+K09 DETECTED FAIL: test_no_persistence_claim (__main__.Skill.test_no_persistence_claim)
+Detected 9/9 seeded skill regressions. Textual canaries, not arbitrary semantic checks.

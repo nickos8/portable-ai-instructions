@@ -1,5 +1,5 @@
 # Quick Start Prompt
-Version: 3.0.1 (proposed)
+Version: 3.0.2 (proposed)
 
 Copy the text below as standalone instructions. Load actual project/module files when accessible; links alone are insufficient. If the platform has a smaller character limit, use the master as an attachment or split the text without dropping authorization or teaching essentials.
 

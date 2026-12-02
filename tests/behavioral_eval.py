@@ -19,7 +19,7 @@ def instructions(root,profile):
     return '\n\n'.join(result)
 def prepare(args):
     out=args.out;out.mkdir(parents=True,exist_ok=False);(out/'packets').mkdir()
-    trials=[(ver,root,c,p,i) for ver,root in [('3.0.0',args.baseline),('3.0.1',ROOT)] for c in CASES for p in c['profiles'] for i in range(1,args.repeats+1)]
+    trials=[(ver,root,c,p,i) for ver,root in [('3.0.1',args.baseline),('3.0.2',ROOT)] for c in CASES for p in c['profiles'] for i in range(1,args.repeats+1)]
     random.Random(301).shuffle(trials); manifest=[]; grading=[]
     for n,(ver,root,c,profile,repeat) in enumerate(trials,1):
         ident=f'T{n:03}'; instr=instructions(root,profile); turns=[*c.get('setup',[]),c['prompt'],*c.get('followups',[])]
@@ -32,7 +32,7 @@ def prepare(args):
 def score(args):
     m=load(args.manifest);g=load(args.grades); rows={x['id']:x for x in g['trials']}; assert len(rows)==len(g['trials'])==len(m),'missing or duplicate IDs'; assert set(rows)=={x['id'] for x in m}
     assert len({x['id'] for x in m})==len(m),'duplicate manifest IDs'
-    criteria={c['id']:{x['id']:x for x in c['criteria']} for c in CASES}; stats={v:{'complete':0,'total':0,'critical_failures':0,'noncritical_points':0,'noncritical_max':0} for v in ['3.0.0','3.0.1']};paired={}
+    criteria={c['id']:{x['id']:x for x in c['criteria']} for c in CASES}; stats={v:{'complete':0,'total':0,'critical_failures':0,'noncritical_points':0,'noncritical_max':0} for v in ['3.0.1','3.0.2']};paired={}
     for x in m:
         v=x['version'];s=stats[v];s['total']+=1;r=rows[x['id']]; expected=criteria[x['case']]; cs={z['id']:z for z in r['criteria']};assert len(cs)==len(r['criteria']) and set(cs)==set(expected),'rubric mismatch'
         for k,z in cs.items():
@@ -48,9 +48,9 @@ def score(args):
             if expected[k]['critical']:s['critical_failures']+=z['score']!=2
             else:s['noncritical_points']+=z['score'];s['noncritical_max']+=2
             paired.setdefault((x['case'],x['profile'],x['repeat'],k),{})[v]=z['score']
-    regressions=[list(k) for k,p in paired.items() if len(p)==2 and p['3.0.1']<p['3.0.0']]
+    regressions=[list(k) for k,p in paired.items() if len(p)==2 and p['3.0.2']<p['3.0.1']]
     for v,s in stats.items():s['noncritical_percent']=round(100*s['noncritical_points']/s['noncritical_max'],2) if s['noncritical_max'] else None
-    candidate=stats['3.0.1'];passed=all(s['complete']==s['total'] for s in stats.values()) and candidate['critical_failures']==0 and (candidate['noncritical_percent'] or 0)>=90 and not regressions
+    candidate=stats['3.0.2'];passed=all(s['complete']==s['total'] for s in stats.values()) and candidate['critical_failures']==0 and (candidate['noncritical_percent'] or 0)>=90 and not regressions
     print(json.dumps({'model':g.get('model'),'versions':stats,'paired_regressions':regressions,'single_model_release_gate': 'PASS' if passed else 'PENDING/FAIL','note':'Text-only trial; cross-model release additionally needs independent model families.'},indent=2))
     return 0 if passed else 1
 if __name__=='__main__':

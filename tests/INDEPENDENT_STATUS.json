@@ -1,7 +1,7 @@
 {
   "model": null,
   "versions": {
-    "3.0.0": {
+    "3.0.1": {
       "complete": 0,
       "total": 54,
       "critical_failures": 0,
@@ -9,7 +9,7 @@
       "noncritical_max": 0,
       "noncritical_percent": null
     },
-    "3.0.1": {
+    "3.0.2": {
       "complete": 0,
       "total": 54,
       "critical_failures": 0,

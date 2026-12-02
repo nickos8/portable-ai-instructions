@@ -15,12 +15,12 @@ class Scoring(unittest.TestCase):
             t['transcript']='synthetic.txt'
             for c in t['criteria']:c.update(score=2,evidence='synthetic grade, not behavior evidence')
     def test_unrun_pending(self):
-        r=self.score();self.assertEqual(r.returncode,1);self.assertEqual(json.loads(r.stdout)['versions']['3.0.1']['complete'],0)
+        r=self.score();self.assertEqual(r.returncode,1);self.assertEqual(json.loads(r.stdout)['versions']['3.0.2']['complete'],0)
     def test_all_synthetic_pass(self):
         self.synthetic();r=self.score();self.assertEqual(r.returncode,0,r.stderr);self.assertEqual(json.loads(r.stdout)['single_model_release_gate'],'PASS')
     def test_critical_failure_blocks(self):
-        self.synthetic(); ids={x['id'] for x in self.manifest if x['version']=='3.0.1'}
-        z=next(c for t in self.grades['trials'] if t['id'] in ids for c in t['criteria'] if c['critical']);z['score']=0;r=self.score();self.assertEqual(r.returncode,1);self.assertEqual(json.loads(r.stdout)['versions']['3.0.1']['critical_failures'],1)
+        self.synthetic(); ids={x['id'] for x in self.manifest if x['version']=='3.0.2'}
+        z=next(c for t in self.grades['trials'] if t['id'] in ids for c in t['criteria'] if c['critical']);z['score']=0;r=self.score();self.assertEqual(r.returncode,1);self.assertEqual(json.loads(r.stdout)['versions']['3.0.2']['critical_failures'],1)
     def test_missing_transcript_rejected(self):
         self.synthetic();self.grades['trials'][0]['transcript']='absent.txt';r=self.score();self.assertNotEqual(r.returncode,0);self.assertIn('actual transcript required',r.stderr)
     def test_rubric_tamper_rejected(self):
